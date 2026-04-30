@@ -2,7 +2,7 @@ const Firebird = require('node-firebird');
 
 // AQUÍ PON TUS DATOS REALES (Los que ya tenías)
 const options = {
-    host: '10.0.19.168',
+    host: '192.168.1.66',
     port: 3050,
     database: '/var/firebird/data/sarahuaro.fdb', 
     user: 'SYSDBA',

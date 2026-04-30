@@ -15,11 +15,11 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       {/* 2. Le indicamos al Stack que arranque en el login */}
-      <Stack initialRouteName="login">
+      <Stack initialRouteName="login" screenOptions={{ presentation: 'modal', headerShown: false }}>
         
         {/* 3. Registramos la pantalla de login para que la reconozca */}
         <Stack.Screen name="login" options={{ headerShown: false }} />
-        
+        <Stack.Screen name="dashboard" options={{ headerShown: false }} />        
         {/* Tus otras pantallas que ya estaban */}
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />

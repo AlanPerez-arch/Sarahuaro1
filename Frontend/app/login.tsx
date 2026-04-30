@@ -32,7 +32,7 @@ export default function LoginScreen() {
 
     try {
       // Cambia "localhost" por la IP de tu computadora si pruebas en tu celular físico
-      const respuesta = await fetch('http://10.0.19.168:3000/api/login', {
+      const respuesta = await fetch('http://192.168.1.66:3000/api/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ username: username, password: password }), 
